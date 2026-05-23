@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1778530814834,
+    "items": [
+      {
+        "name": "Espresso",
+        "price": 19.99
+      },
+      {
+        "name": "Americano",
+        "price": 14.99
+      },
+      {
+        "name": "Flat White",
+        "price": 15.99
+      }
+    ],
+    "total": "50.97",
+    "date": "5/11/2026, 11:20:14 PM"
+  },
+  {
+    "id": 1778531112405,
+    "items": [
+      {
+        "name": "Espresso",
+        "price": 19.99
+      },
+      {
+        "name": "Americano",
+        "price": 14.99
+      },
+      {
+        "name": "Cappuccino",
+        "price": 12.99
+      }
+    ],
+    "total": "47.97",
+    "date": "5/11/2026, 11:25:12 PM"
+  },
+  {
+    "id": 1778531135296,
+    "items": [
+      {
+        "name": "Espresso",
+        "price": 19.99
+      },
+      {
+        "name": "Latte",
+        "price": 22.99
+      },
+      {
+        "name": "Flat White",
+        "price": 15.99
+      }
+    ],
+    "total": "58.97",
+    "date": "5/11/2026, 11:25:35 PM"
+  },
+  {
+    "id": 1778663379474,
+    "items": [
+      {
+        "name": "Espresso",
+        "price": 19.99
+      },
+      {
+        "name": "Americano",
+        "price": 14.99
+      },
+      {
+        "name": "Flat White",
+        "price": 15.99
+      }
+    ],
+    "total": "50.97",
+    "date": "5/13/2026, 12:09:39 PM"
+  }
+]

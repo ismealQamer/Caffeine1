@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Caffeine Cove</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="admin-nav">
+        <div class="nav-logo">
+            <i class="fa-solid fa-mug-hot"></i> Caffeine Cove Admin
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="btn-back"><i class="fa-solid fa-arrow-left"></i> Back to Site</a>
+        </div>
+    </nav>
+
+    <main class="admin-container">
+        
+        <div class="admin-header">
+            <h1>Dashboard Overview</h1>
+            <p>Manage your orders and messages stored locally.</p>
+        </div>
+
+        <div class="dashboard-grid">
+            
+            <!-- Orders Section -->
+            <section class="dashboard-card">
+                <div class="card-header" >
+                    <h2><i class="fa-solid fa-bag-shopping"></i> Recent Orders</h2>
+                    <span class="badge" id="orders-count">0</span>
+                </div>
+                <div class="card-body">
+                    <div id="orders-list" class="data-list">
+                        <!-- Orders will be loaded here by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Messages/Reservations Section -->
+            <section class="dashboard-card">
+                <div class="card-header">
+                    <h2><i class="fa-regular fa-envelope"></i> Messages & Reservations</h2>
+                    <span class="badge" id="messages-count">0</span>
+                </div>
+                <div class="card-body">
+                    <div id="messages-list" class="data-list">
+                        <!-- Messages will be loaded here by JS -->
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>
